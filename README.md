@@ -58,12 +58,13 @@ when something is wrong.
 
 | Guide | What it covers |
 | --- | --- |
-| [The admin web](https://docs.nx-panel.org/addons/shop) | every page, the bot's texts, the reports |
+| [The admin web](https://docs.nx-panel.org/addons/shop) | every page, categories, renewing from a plan, cancel and delete, the bot's texts, the reports |
 | [Payments](https://docs.nx-panel.org/addons/shop-payments) | card-to-card with receipts and the bank's SMS, the generic gateway, exchange rates |
 | [The web app](https://docs.nx-panel.org/addons/shop-portal) | the portal and the Telegram mini-app, sign-in by email, SMS or the bot |
 | [Codes and referrals](https://docs.nx-panel.org/addons/shop-promotions) | discount codes, gift codes, the referral reward |
 | [Agents](https://docs.nx-panel.org/addons/shop-agents) | levels, prepaid agents, their statement |
 | [Backup and restore](https://docs.nx-panel.org/addons/shop-backup) | Shop's own encrypted backup, moving to a new host, after a panel restore |
+| [The admin in Telegram](https://docs.nx-panel.org/addons/shop-telegram) | pairing your Telegram with your admin account, the admin as a mini-app, `/admin` and `/find` in the bot |
 
 ## Customers' languages
 

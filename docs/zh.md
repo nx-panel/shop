@@ -42,12 +42,13 @@ sh install.sh --method script --opt port=8095 --panel-url https://your-panel --c
 
 | 指南 | 内容 |
 | --- | --- |
-| [管理后台](admin.zh.md) | 每个页面、机器人文案、报表 |
+| [管理后台](admin.zh.md) | 每个页面、分类、按套餐续费、取消与删除、机器人文案、报表 |
 | [支付](payments.zh.md) | 凭证和银行短信确认的卡对卡转账、通用网关、汇率 |
 | [网页应用](portal.zh.md) | 网页门户和 Telegram 小程序，通过邮件、短信或机器人登录 |
 | [优惠码和推荐](promotions.zh.md) | 折扣码、礼品码、推荐奖励 |
 | [代理](agents.zh.md) | 等级、预付费代理、代理账单 |
 | [备份与恢复](backup.zh.md) | Shop 自己的加密备份、迁移到新服务器、面板恢复之后 |
+| [Telegram 中的管理员](https://docs.nx-panel.org/zh/addons/shop-telegram) | 将您的 Telegram 绑定到管理员账户、迷你应用形式的管理后台、机器人中的 `/admin` 和 `/find` |
 
 ## 客户语言
 
