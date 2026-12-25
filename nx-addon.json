@@ -242,9 +242,9 @@
     }
   ],
   "setup": "/nx/setup",
-  "signature": "Ayx8kyataj7t6LQFgai79kkpwpcwRRunV717QLAGHNFSuQpNkCSk3/uTCsJDXI9x2qMmA8s9w3mUQT8X/wrjCg==",
+  "signature": "G02f0otSby7nO/w0wJFEe/tf6+WqhbDotRPBFCKOnAeD8ZcdNlVg36cQmX2dsNRUGASB0hziEbD6CGFdfwa7BQ==",
   "slug": "shop",
   "ui": "/",
-  "version": "0.4.0",
+  "version": "0.5.0",
   "webhook": "/nx/events"
 }
