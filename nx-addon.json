@@ -16,6 +16,7 @@
     "user.quota_warning",
     "user.quota_reached",
     "user.renewed",
+    "user.deleting_soon",
     "panel.restore_applied"
   ],
   "health": "/health",
@@ -225,7 +226,7 @@
   "name": "NX Shop",
   "publisher": "NX",
   "requires": {
-    "panel": "\u003e=0.1.0"
+    "panel": "\u003e=0.4.2"
   },
   "scopes": [
     {
@@ -242,9 +243,9 @@
     }
   ],
   "setup": "/nx/setup",
-  "signature": "G02f0otSby7nO/w0wJFEe/tf6+WqhbDotRPBFCKOnAeD8ZcdNlVg36cQmX2dsNRUGASB0hziEbD6CGFdfwa7BQ==",
+  "signature": "0vd170JJV63vXhAYZy3q7XVSUyxmkQ2E8ywUC2NtuF4+MLDwPgfxcM3xp3Eq2XoEOffr/XO4RFENdVmpHlFRBw==",
   "slug": "shop",
   "ui": "/",
-  "version": "0.5.0",
+  "version": "0.5.1",
   "webhook": "/nx/events"
 }
